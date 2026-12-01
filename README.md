@@ -1,20 +1,20 @@
 Data Analyst Assessment
-## Is TECHi Traffic Actually Up?
+## Is   Traffic Actually Up?
 
 ## 1. Project Overview
 
-This project investigates whether TECHi's website traffic is genuinely growing and whether the reported **30% year-over-year (YoY) increase** is supported by the available evidence.
+This project investigates whether  's website traffic is genuinely growing and whether the reported **30% year-over-year (YoY) increase** is supported by the available evidence.
 
 The assessment combines two separate datasets:
 
-- **Article dataset:** 120 article-category records collected from six public TECHi website sections.
+- **Article dataset:** 120 article-category records collected from six public   website sections.
 - **Traffic dataset:** A supplied assessment dataset containing monthly sessions and newsletter figures from September 2025 to August 2026.
 
 The project uses web scraping, data preparation, exploratory analysis, visualization, and business interpretation to evaluate traffic trends and provide recommendations.
 
-A key objective is to distinguish genuine audience growth from possible measurement changes and temporary traffic events. The project also evaluates whether TECHi should continue investing editorial resources in its Guides section.
+A key objective is to distinguish genuine audience growth from possible measurement changes and temporary traffic events. The project also evaluates whether   should continue investing editorial resources in its Guides section.
 
-**Important data distinction:** Article records were collected from public TECHi pages. The traffic dataset was supplied for the assessment and is not live analytics data retrieved from TECHi.
+**Important data distinction:** Article records were collected from public   pages. The traffic dataset was supplied for the assessment and is not live analytics data retrieved from  .
 
 ---
 
@@ -22,7 +22,7 @@ A key objective is to distinguish genuine audience growth from possible measurem
 
 The main objectives were to:
 
-1. Collect the 20 newest article records from each of six TECHi sections.
+1. Collect the 20 newest article records from each of six   sections.
 2. Prepare and validate the article dataset.
 3. Analyze monthly website sessions and category-level performance.
 4. Identify unusual traffic movements and possible measurement issues.
@@ -55,10 +55,10 @@ The analysis is reproducible through Python scripts and the Excel workbook. No J
 The project is organized into separate folders for data, scripts, analysis outputs, charts, and final deliverables.
 
 ```text
-TECHi-Data-Analyst-Assessment/
+ -Data-Analyst-Assessment/
 │
 ├── data/
-│   ├── techi_articles.csv
+│   ├──  _articles.csv
 │   ├── traffic_table.csv
 │   ├── article_content.json
 │   ├── collection_validation.csv
@@ -66,7 +66,7 @@ TECHi-Data-Analyst-Assessment/
 │   └── phase2_manual_review.csv
 │
 ├── scripts/
-│   ├── scrape_techi.py
+│   ├── scrape_ .py
 │   ├── prepare_article_content.py
 │   ├── finalize_phase2.py
 │   ├── audit_duplicates.py
@@ -90,13 +90,13 @@ TECHi-Data-Analyst-Assessment/
 │   └── section_traffic_trends.png
 │
 ├── outputs/
-│   ├── techi_traffic_analysis.xlsx
+│   ├──  _traffic_analysis.xlsx
 │   ├── phase3_analysis_summary.txt
 │   ├── phase5_audit_report.csv
 │   └── phase5_audit_report.txt
 │
 ├── deliverables/
-│   ├── techi_traffic_memo.md
+│   ├──  _traffic_memo.md
 │   ├── article_findings.csv
 │   └── phase4_evidence_checklist.txt
 │
@@ -143,7 +143,7 @@ The traffic dataset was kept separate from the scraped article dataset because t
 
 ### Phase 2: Article Collection and Data Preparation
 
-Article records were collected from six public TECHi categories:
+Article records were collected from six public   categories:
 
 1. AI
 2. Markets
@@ -202,7 +202,7 @@ Two charts were generated:
 1. `monthly_total_sessions.png` — overall reported monthly sessions.
 2. `section_traffic_trends.png` — reported sessions across the six sections.
 
-Supporting CSV tables were exported to `analysis/`, and the Excel workbook was created at `outputs/techi_traffic_analysis.xlsx`.
+Supporting CSV tables were exported to `analysis/`, and the Excel workbook was created at `outputs/ _traffic_analysis.xlsx`.
 
 ### Phase 4: Findings and Business Recommendation
 
@@ -212,13 +212,13 @@ The memo addresses:
 
 - Whether the 30% YoY claim can be verified.
 - The best available estimate of the underlying traffic trend.
-- Whether TECHi should retire the Guides section.
+- Whether   should retire the Guides section.
 - Relevant article-level findings.
 - Important assumptions and limitations.
 - The potential cost of making the wrong decision.
 - The additional information needed to improve confidence.
 
-The final memo is available at `deliverables/techi_traffic_memo.md`.
+The final memo is available at `deliverables/ _traffic_memo.md`.
 
 ### Phase 5: Final Quality Audit
 
@@ -297,9 +297,9 @@ The available evidence does not support treating the reported 30% YoY increase a
 
 The February 2026 analytics change creates a significant limitation when comparing reported traffic levels before and after that date.
 
-TECHi should independently verify its analytics implementation and obtain comparable tracking data before making major decisions based on the reported increase.
+  should independently verify its analytics implementation and obtain comparable tracking data before making major decisions based on the reported increase.
 
-For Guides, the recommendation is not to retire the section immediately. Instead, TECHi should review its publishing activity, evergreen content value, search contribution, and newsletter potential before making a final decision.
+For Guides, the recommendation is not to retire the section immediately. Instead,   should review its publishing activity, evergreen content value, search contribution, and newsletter potential before making a final decision.
 
 This approach reduces the risk of making an irreversible editorial decision using incomplete evidence.
 
@@ -335,7 +335,7 @@ The dependencies are listed in `requirements.txt`.
 From PowerShell, navigate to the project folder:
 
 ```powershell
-cd E:\TECHi-Data-Analyst-Assessment
+cd E:\ -Data-Analyst-Assessment
 ```
 
 Install the required packages:
@@ -349,7 +349,7 @@ python -m pip install -r requirements.txt
 The scripts should be run from the project root in the following order:
 
 ```powershell
-python scripts/scrape_techi.py
+python scripts/scrape_ .py
 python scripts/prepare_article_content.py
 python scripts/finalize_phase2.py
 python scripts/phase3_traffic_analysis.py
@@ -361,7 +361,7 @@ Later phases use files generated by earlier phases, so the workflow order matter
 
 **Important notes:**
 
-- `data/traffic_table.csv` is the supplied assessment dataset. It is not scraped from TECHi.
+- `data/traffic_table.csv` is the supplied assessment dataset. It is not scraped from  .
 - The article scraper retrieves current public website content. Running it again later may produce different article records as the website changes.
 - Re-running the full workflow may overwrite generated outputs.
 - The final analysis can be reviewed through the Python scripts, exported CSV tables, and Excel workbook.
@@ -372,15 +372,15 @@ Later phases use files generated by earlier phases, so the workflow order matter
 
 | Deliverable | Location |
 |---|---|
-| Article dataset | `data/techi_articles.csv` |
+| Article dataset | `data/ _articles.csv` |
 | Traffic dataset | `data/traffic_table.csv` |
 | Article content | `data/article_content.json` |
 | Collection validation | `data/collection_validation.csv` |
 | Collection methodology | `method.txt` |
-| Traffic analysis workbook | `outputs/techi_traffic_analysis.xlsx` |
+| Traffic analysis workbook | `outputs/ _traffic_analysis.xlsx` |
 | Monthly traffic chart | `charts/monthly_total_sessions.png` |
 | Section traffic chart | `charts/section_traffic_trends.png` |
-| Final business memo | `deliverables/techi_traffic_memo.md` |
+| Final business memo | `deliverables/ _traffic_memo.md` |
 | Article findings | `deliverables/article_findings.csv` |
 | Evidence checklist | `deliverables/phase4_evidence_checklist.txt` |
 | Final audit reports | `outputs/phase5_audit_report.txt` and `outputs/phase5_audit_report.csv` |
@@ -393,4 +393,4 @@ This project combines public website data collection, data preparation, traffic 
 
 The main conclusion is that an increase in reported website sessions does not automatically mean that the real audience has grown by the same amount. Analytics implementation changes, unusual external events, and publishing activity can all influence reported numbers.
 
-By keeping the article and traffic sources separate, validating the datasets, documenting assumptions, and explaining limitations, this project provides a cautious and evidence-based assessment of TECHi's traffic performance and editorial decisions.
+By keeping the article and traffic sources separate, validating the datasets, documenting assumptions, and explaining limitations, this project provides a cautious and evidence-based assessment of  's traffic performance and editorial decisions.
