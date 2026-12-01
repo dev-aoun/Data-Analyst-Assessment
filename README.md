@@ -1,4 +1,4 @@
-# TECHi Data Analyst Assessment
+Data Analyst Assessment
 ## Is TECHi Traffic Actually Up?
 
 ## 1. Project Overview
